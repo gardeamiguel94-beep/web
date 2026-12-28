@@ -1,0 +1,23 @@
+# BID Soluciones Integrales
+
+> Mantenimiento coordinado y documentado para casas, condominios y negocios en Querétaro, México. Un solo responsable revisa, cotiza por escrito, coordina al técnico y cierra cada servicio con evidencia.
+
+## Servicios
+- [Plomería](/servicios/plomeria/): fugas, drenajes, tinacos, calentadores, regaderas.
+- [Impermeabilización](/servicios/impermeabilizacion/): azoteas, goteras, filtraciones, humedad y salitre.
+- [Electricidad](/servicios/electricidad/): fallas, cortos, contactos, lámparas y revisiones.
+- [Pintura](/servicios/pintura/): interiores, fachadas, edificios y bardas.
+- [Carpintería y pisos](/servicios/carpinteria-y-pisos/): piso laminado, closets, gabinetes y puertas.
+- [Remodelación](/servicios/remodelacion/): baños, cocinas, ampliaciones y acabados.
+- [Velarias y sombras](/servicios/velarias-y-sombras/): terrazas, patios y áreas comunes.
+- [Limpieza e hidrolavado](/servicios/limpieza-e-hidrolavado/): fachadas, bardas y estacionamientos.
+
+## Para quién
+- [Condominios y negocios](/condominios/): reportes centralizados, mantenimiento programado y evidencia para el comité.
+
+## Cómo funciona
+- [Cómo trabajamos](/como-trabajamos/): nos cuentas, revisamos, cotizamos por escrito, coordinamos, documentamos y cerramos.
+- [Tecnología](/tecnologia/): Home Scan, BIDAI, BID OS.
+
+## Contacto
+- [Solicitar servicio](/contacto/)
