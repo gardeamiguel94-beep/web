@@ -33,7 +33,7 @@ export default function ContactForm() {
     <AnimatePresence mode="wait">
       {sent ? (
         <motion.div key="ok" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="rounded-[28px] bg-white p-10" role="status">
-          <p className="text-sm font-semibold uppercase tracking-[0.18em] text-petrol">Listo</p>
+          <p className="text-lg font-medium text-petrol">Listo</p>
           <h2 className="mt-3 text-3xl font-semibold tracking-tight">Recibimos tu solicitud.</h2>
           <p className="mt-3 text-muted">
             {site.whatsapp ? "Se abrió WhatsApp con tu mensaje; envíalo para que te respondamos." : "[Pendiente: conectar el envío al canal operativo de BID.] Mientras tanto, escríbenos por WhatsApp."}

@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 export default function ContactoPage() {
   return (
     <>
-      <PageHero eyebrow="Solicitar servicio" title="Cuéntanos qué necesita tu inmueble." text="Mientras más detalle nos des, más rápido te damos el siguiente paso. No pedimos tu dirección completa en este primer contacto." crumbs={[{ href: "/contacto/", label: "Contacto" }]} />
+      <PageHero compact kicker="Solicitar servicio" title="Cuéntanos qué necesita tu inmueble." accent={["inmueble."]} text="Mientras más detalle nos des, más rápido te damos el siguiente paso. No pedimos tu dirección completa en este primer contacto." image="/img/g/bg-tecnico.webp" imageAlt="Técnico de BID revisando un muro" position="center 35%" crumbs={[{ href: "/contacto/", label: "Contacto" }]} />
       <section className="bg-paper py-20 md:py-28">
         <div className="mx-auto grid max-w-7xl gap-12 px-5 md:grid-cols-[1.4fr_1fr] md:px-8">
           <Suspense fallback={null}>

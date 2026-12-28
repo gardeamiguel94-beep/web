@@ -2,6 +2,7 @@
 import { useRef, useState } from "react";
 import { AnimatePresence, motion, useMotionValueEvent, useReducedMotion, useScroll } from "motion/react";
 import { Check, Camera, MessageCircle, MapPin, Wrench } from "lucide-react";
+import Kinetic from "@/components/motion/Kinetic";
 
 const steps = [
   { k: "Nos cuentas", t: "Describe el problema en 1 minuto", d: "Por WhatsApp o desde la app, con fotos si tienes. Si no sabes qué es, también sirve: lo revisamos." },
@@ -14,7 +15,7 @@ function Screen({ i }: { i: number }) {
   if (i === 0)
     return (
       <div className="flex h-full flex-col gap-3 p-4">
-        <p className="text-[11px] font-semibold uppercase tracking-wider text-muted">Nueva solicitud</p>
+        <p className="text-xs font-semibold text-muted">Nueva solicitud</p>
         <p className="text-lg font-semibold leading-tight">¿Qué necesitas?</p>
         <div className="flex flex-wrap gap-1.5">
           {["Plomería", "Electricidad", "Impermeabilización", "Pintura", "No sé qué es"].map((c, n) => (
@@ -33,7 +34,7 @@ function Screen({ i }: { i: number }) {
   if (i === 1)
     return (
       <div className="flex h-full flex-col gap-2.5 p-4">
-        <p className="text-[11px] font-semibold uppercase tracking-wider text-muted">Cotización [FOLIO]</p>
+        <p className="text-xs font-semibold text-muted">Cotización [FOLIO]</p>
         {[
           { n: 1, t: "Localizar y reparar fuga", items: ["Revisión de la zona", "Cambio de conexión dañada", "Prueba de presión"] },
           { n: 2, t: "Resane y pintura", items: ["Resane del muro", "Sellador", "Dos capas de pintura"] },
@@ -54,7 +55,7 @@ function Screen({ i }: { i: number }) {
   if (i === 2)
     return (
       <div className="flex h-full flex-col gap-3 p-4">
-        <p className="text-[11px] font-semibold uppercase tracking-wider text-muted">Seguimiento</p>
+        <p className="text-xs font-semibold text-muted">Seguimiento</p>
         <ol className="relative space-y-2.5 pl-1">
           {["Solicitado", "Confirmado", "En camino", "En proceso", "Confirmación", "Completado"].map((s, n) => (
             <li key={s} className="flex items-center gap-2.5 text-[12px]">
@@ -75,7 +76,7 @@ function Screen({ i }: { i: number }) {
     );
   return (
     <div className="flex h-full flex-col gap-3 p-4">
-      <p className="text-[11px] font-semibold uppercase tracking-wider text-muted">Cierre del servicio</p>
+      <p className="text-xs font-semibold text-muted">Cierre del servicio</p>
       <div className="grid grid-cols-2 gap-1.5">
         <figure className="relative">
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -136,8 +137,8 @@ export default function AppStory() {
       <div className={`${reduce ? "" : "sticky top-0"} flex min-h-screen items-center`}>
         <div className="mx-auto grid w-full max-w-7xl items-center gap-6 px-5 py-16 md:py-20 md:grid-cols-2 md:gap-16 md:px-8">
           <div className="order-2 md:order-1">
-            <p className="text-sm font-semibold uppercase tracking-[0.18em] text-petrol">Cómo trabajamos</p>
-            <h2 className="mt-3 text-[clamp(34px,5vw,64px)] font-semibold leading-[1] tracking-[-0.04em]">Del problema al cierre, en tu celular.</h2>
+            <p className="text-lg font-medium text-petrol">Cómo trabajamos</p>
+            <Kinetic text="Del problema al cierre, en tu celular." className="mt-3 text-[clamp(34px,5vw,64px)] font-semibold leading-[1] tracking-[-0.04em]" />
             <ol className="mt-5 space-y-2 md:mt-8">
               {steps.map((s, n) => (
                 <li key={s.k} className={active === n ? "" : "hidden md:block"}>

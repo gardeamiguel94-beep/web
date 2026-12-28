@@ -1,6 +1,7 @@
 "use client";
 import { motion, useReducedMotion } from "motion/react";
 import { CalendarCheck, FileText, Camera } from "lucide-react";
+import Kinetic from "@/components/motion/Kinetic";
 
 const items = [
   { icon: CalendarCheck, pain: "“No llegó o me cambió la cita.”", fix: "Te confirmamos fecha, hora y quién va. Y si algo cambia, te avisamos antes." },
@@ -13,7 +14,7 @@ export default function PromiseSection() {
   return (
     <section className="bg-paper py-28 md:py-36">
       <div className="mx-auto max-w-7xl px-5 md:px-8">
-        <h2 className="max-w-3xl text-[clamp(34px,5vw,64px)] font-semibold leading-[1] tracking-[-0.04em]">Lo que suele salir mal. Y cómo lo evitamos.</h2>
+        <Kinetic text="Lo que suele salir mal. Y cómo lo evitamos." className="max-w-3xl text-[clamp(34px,5vw,64px)] font-semibold leading-[1] tracking-[-0.04em]" />
         <div className="mt-14 grid gap-5 md:grid-cols-3">
           {items.map((it, i) => (
             <motion.article

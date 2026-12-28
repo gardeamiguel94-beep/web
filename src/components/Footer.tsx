@@ -14,7 +14,7 @@ export default function Footer() {
           </p>
         </div>
         <div>
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-white/40">Servicios</p>
+          <p className="text-sm font-semibold text-white/50">Servicios</p>
           <ul className="mt-4 space-y-2 text-sm">
             {services.map((s) => (
               <li key={s.slug}><Link className="hover:text-white" href={`/servicios/${s.slug}/`}>{s.name}</Link></li>
@@ -22,7 +22,7 @@ export default function Footer() {
           </ul>
         </div>
         <div>
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-white/40">BID</p>
+          <p className="text-sm font-semibold text-white/50">BID</p>
           <ul className="mt-4 space-y-2 text-sm">
             <li><Link className="hover:text-white" href="/condominios/">Condominios y negocios</Link></li>
             <li><Link className="hover:text-white" href="/como-trabajamos/">Cómo trabajamos</Link></li>
@@ -32,7 +32,7 @@ export default function Footer() {
           </ul>
         </div>
         <div>
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-white/40">Contacto</p>
+          <p className="text-sm font-semibold text-white/50">Contacto</p>
           <ul className="mt-4 space-y-2 text-sm">
             <li><Link className="hover:text-white" href="/contacto/">Solicitar servicio</Link></li>
             <li>{site.phoneLabel}</li>

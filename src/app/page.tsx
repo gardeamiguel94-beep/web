@@ -8,6 +8,7 @@ import Segments from "@/components/home/Segments";
 import TechBento from "@/components/home/TechBento";
 import Faq from "@/components/Faq";
 import CtaBand from "@/components/CtaBand";
+import ScrollMarquee from "@/components/motion/ScrollMarquee";
 
 const faqs = [
   { q: "¿En qué zonas de Querétaro trabajan?", a: "Atendemos casas, condominios y negocios en Querétaro. Escríbenos con tu zona y te confirmamos cobertura y disponibilidad." },
@@ -25,6 +26,9 @@ export default function Home() {
       <PromiseSection />
       <AppStory />
       <ServicesRail />
+      <section className="bg-paper pb-8 text-petrol">
+        <ScrollMarquee rows={[["Fugas", "Goteras", "Cortos", "Humedad", "Salitre"], ["Pisos", "Closets", "Fachadas", "Velarias", "Bardas"]]} />
+      </section>
       <EvidenceWall />
       <Segments />
       <TechBento />

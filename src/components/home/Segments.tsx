@@ -29,7 +29,7 @@ function TiltCard({ c }: { c: (typeof cards)[number] }) {
       style={reduce ? {} : { rotateX: rx, rotateY: ry, transformPerspective: 900 }}
       className="group relative block aspect-[4/5] overflow-hidden rounded-[28px] bg-ink text-white"
     >
-      <Image src={c.img} alt={c.alt} fill sizes="(max-width: 768px) 100vw, 33vw" className="duotone object-cover transition-transform duration-[1.2s] group-hover:scale-105" />
+      <Image src={c.img} alt={c.alt} fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover transition-transform duration-[1.2s] group-hover:scale-105" />
       <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/40 to-transparent" aria-hidden="true" />
       <div className="absolute inset-x-7 bottom-7">
         <p className="text-sm font-semibold text-sun">{c.eyebrow}</p>

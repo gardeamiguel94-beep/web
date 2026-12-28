@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { motion, useReducedMotion } from "motion/react";
 import { ScanLine, Sparkles, LayoutDashboard, Wand2 } from "lucide-react";
+import Kinetic from "@/components/motion/Kinetic";
 
 const tiles = [
   { icon: ScanLine, name: "Home Scan", text: "Manda fotos y recibe una primera orientación de lo que puede estar pasando.", span: "md:col-span-2", dark: true },
@@ -17,8 +18,8 @@ export default function TechBento() {
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div className="max-w-2xl">
-            <p className="text-sm font-semibold uppercase tracking-[0.18em] text-petrol">Tecnología BID</p>
-            <h2 className="mt-3 text-[clamp(34px,5vw,64px)] font-semibold leading-[1] tracking-[-0.04em]">La parte inteligente de tu mantenimiento.</h2>
+            <p className="text-lg font-medium text-petrol">Tecnología BID</p>
+            <Kinetic text="La parte inteligente de tu mantenimiento." className="mt-3 text-[clamp(34px,5vw,64px)] font-semibold leading-[1] tracking-[-0.04em]" />
           </div>
           <p className="max-w-sm text-muted">La tecnología apoya; las decisiones importantes siempre las revisa un técnico.</p>
         </div>
@@ -36,7 +37,6 @@ export default function TechBento() {
               <h3 className="mt-10 text-2xl font-semibold tracking-tight">{t.name}</h3>
               <p className={`mt-2 max-w-md ${t.dark ? "text-white/70" : "text-muted"}`}>{t.text}</p>
               {t.badge && <span className="absolute right-6 top-6 rounded-full bg-mist px-3 py-1 text-xs font-semibold text-petrol">{t.badge}</span>}
-              <div className={`pointer-events-none absolute -bottom-16 -right-16 h-48 w-48 rounded-full transition-transform duration-700 group-hover:scale-150 ${t.dark ? "bg-white/5" : "bg-mist"}`} aria-hidden="true" />
             </motion.article>
           ))}
         </div>
