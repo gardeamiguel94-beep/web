@@ -8,6 +8,8 @@ const nextConfig: NextConfig = {
   ...(isExport
     ? { output: "export", trailingSlash: true, images: { unoptimized: true } }
     : { trailingSlash: true }),
+  // Permite abrir el modo desarrollo desde la IP de la red local (celular, otra compu)
+  allowedDevOrigins: ["192.168.3.1", "192.168.*.*"],
   turbopack: {
     rules: {
       "*.css": {

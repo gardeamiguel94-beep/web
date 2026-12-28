@@ -29,3 +29,7 @@ export const nav = [
   { href: "/tecnologia/", label: "Tecnología" },
   { href: "/nosotros/", label: "Nosotros" },
 ];
+
+// Interruptor de lanzamiento: mientras no sea "1", el sitio pide a buscadores NO indexarlo
+// (versión de revisión con datos pendientes). Se activa en Vercel con NEXT_PUBLIC_SITE_INDEX=1.
+export const indexable = process.env.NEXT_PUBLIC_SITE_INDEX === "1";
