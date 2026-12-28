@@ -10,7 +10,8 @@ export default function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
-  const dark = pathname === "/" && !scrolled;
+  const lightPages = ["/aviso-de-privacidad/", "/terminos/"];
+  const dark = !scrolled && !lightPages.includes(pathname);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
