@@ -40,6 +40,7 @@ const org = {
   logo: `${site.url}/brand/bid-logo.svg`,
   image: `${site.url}/og.jpg`,
   slogan: site.tagline,
+  telephone: site.phone,
   areaServed: { "@type": "City", name: "Querétaro" },
   address: { "@type": "PostalAddress", addressLocality: "Querétaro", addressRegion: "Qro.", addressCountry: "MX" },
 };

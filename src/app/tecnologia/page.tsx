@@ -23,7 +23,7 @@ const tools = [
 ];
 
 const faqs = [
-  { q: "¿Necesito descargar una app?", a: "Tu cuenta de BID funciona desde el navegador del celular o la computadora. [Confirmar con BID si también hay app en tiendas.]" },
+  { q: "¿Necesito descargar una app?", a: "Tu cuenta de BID funciona desde el navegador del celular o la computadora." },
   { q: "¿La inteligencia artificial decide el precio?", a: "No. BIDAI ayuda a ordenar la información; la cotización la revisa y la firma el equipo de BID." },
   { q: "¿Qué pasa con mis fotos y datos?", a: "Se usan para atender tu servicio y quedan en tu historial. Consulta el aviso de privacidad." },
 ];

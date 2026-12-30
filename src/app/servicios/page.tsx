@@ -31,7 +31,7 @@ export default function ServiciosPage() {
         kicker="Servicios de mantenimiento en Querétaro"
         title="Todo lo que tu inmueble necesita."
         accent={["necesita"]}
-        text="Ocho oficios coordinados por una sola persona. Si un problema toca varios, es un solo servicio, una sola cotización y un solo responsable."
+        text="Doce oficios coordinados por una sola persona. Si un problema toca varios, es un solo servicio, una sola cotización y un solo responsable."
         image="/img/g/bg-piso.webp"
         imageAlt="Técnico de BID cortando piso laminado"
         crumbs={[{ href: "/servicios/", label: "Servicios" }]}

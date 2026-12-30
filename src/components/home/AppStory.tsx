@@ -98,9 +98,9 @@ function Screen({ i }: { i: number }) {
   );
 }
 
-function Phone({ i }: { i: number }) {
+function Phone({ i, animate = true }: { i: number; animate?: boolean }) {
   return (
-    <div className="relative mx-auto aspect-[9/19] w-[min(300px,52vw)] md:w-[300px] rounded-[44px] bg-ink p-2.5 shadow-[0_40px_80px_-30px_rgba(4,32,43,0.55)]">
+    <div className="relative mx-auto aspect-[9/19] w-[min(270px,72vw)] md:w-[300px] rounded-[44px] bg-ink p-2.5 shadow-[0_40px_80px_-30px_rgba(4,32,43,0.55)]">
       <div className="absolute left-1/2 top-4 z-10 h-5 w-24 -translate-x-1/2 rounded-full bg-ink" aria-hidden="true" />
       <div className="relative h-full overflow-hidden rounded-[36px] bg-white text-ink">
         <div className="flex items-center justify-between bg-petrol px-4 pb-2.5 pt-9">
@@ -108,6 +108,9 @@ function Phone({ i }: { i: number }) {
           <img src="/brand/bid-logo-blanco.svg" alt="" className="h-6 w-auto" />
           <span className="grid h-6 w-6 place-items-center rounded-full bg-sun text-[9px] font-bold text-ink">TÚ</span>
         </div>
+        {!animate ? (
+          <div className="absolute inset-x-0 bottom-0 top-[68px]"><Screen i={i} /></div>
+        ) : (
         <AnimatePresence mode="wait">
           <motion.div
             key={i}
@@ -120,6 +123,7 @@ function Phone({ i }: { i: number }) {
             <Screen i={i} />
           </motion.div>
         </AnimatePresence>
+        )}
       </div>
     </div>
   );
@@ -133,7 +137,9 @@ export default function AppStory() {
   useMotionValueEvent(scrollYProgress, "change", (v) => setActive(Math.min(steps.length - 1, Math.floor(v * steps.length))));
 
   return (
-    <section ref={ref} id="como-funciona" className="relative bg-mist" style={{ height: reduce ? "auto" : `${steps.length * 90 + 40}vh` }}>
+    <>
+    <MobileStory />
+    <section ref={ref} id="como-funciona" className="relative hidden bg-mist md:block" style={{ height: reduce ? "auto" : `${steps.length * 90 + 40}vh` }}>
       <div className={`${reduce ? "" : "sticky top-0"} flex min-h-screen items-center`}>
         <div className="mx-auto grid w-full max-w-7xl items-center gap-6 px-5 py-16 md:py-20 md:grid-cols-2 md:gap-16 md:px-8">
           <div className="order-2 md:order-1">
@@ -168,6 +174,64 @@ export default function AppStory() {
             <Phone i={active} />
           </div>
         </div>
+      </div>
+    </section>
+    </>
+  );
+}
+
+/** Celular: carrusel deslizable, un paso por tarjeta, con su pantalla completa. */
+function MobileStory() {
+  const reduce = useReducedMotion();
+  const track = useRef<HTMLDivElement>(null);
+  const [idx, setIdx] = useState(0);
+  const go = (n: number) => {
+    const el = track.current?.children[n] as HTMLElement | undefined;
+    el?.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "nearest", inline: "center" });
+  };
+  return (
+    <section id="como-funciona-movil" className="bg-mist py-20 md:hidden" aria-label="Cómo funciona la app">
+      <div className="px-5">
+        <p className="text-lg font-medium text-petrol">Cómo trabajamos</p>
+        <Kinetic text="Del problema al cierre, en tu celular." className="mt-3 text-[38px] font-semibold leading-[1] tracking-[-0.04em]" />
+        <p className="mt-3 text-muted">Desliza para ver cada paso.</p>
+      </div>
+      <div
+        ref={track}
+        onScroll={(e) => {
+          const t = e.currentTarget;
+          setIdx(Math.round(t.scrollLeft / (t.scrollWidth / steps.length)));
+        }}
+        className="mt-8 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+      >
+        {steps.map((s, n) => (
+          <motion.article
+            key={s.k}
+            className="w-[82vw] min-w-0 shrink-0 snap-center rounded-[32px] bg-white p-5"
+            initial={reduce ? false : { opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.7, delay: n * 0.08 }}
+          >
+            <Phone i={n} animate={false} />
+            <p className="mt-6 text-sm font-semibold text-petrol">Paso {n + 1} de {steps.length}</p>
+            <h3 className="mt-1 text-2xl font-semibold leading-tight tracking-tight">{s.t}</h3>
+            <p className="mt-2 text-[15px] leading-relaxed text-muted">{s.d}</p>
+          </motion.article>
+        ))}
+      </div>
+      <div className="mt-4 flex items-center justify-center gap-2">
+        {steps.map((s, n) => (
+          <button
+            key={s.k}
+            type="button"
+            aria-label={`Ver paso ${n + 1}: ${s.k}`}
+            onClick={() => go(n)}
+            className="grid h-11 w-11 place-items-center"
+          >
+            <span className={`block h-2 rounded-full transition-all duration-300 ${idx === n ? "w-7 bg-petrol" : "w-2 bg-ink/20"}`} />
+          </button>
+        ))}
       </div>
     </section>
   );

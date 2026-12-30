@@ -6,6 +6,7 @@ import CtaBand from "@/components/CtaBand";
 import Kinetic, { FadeText } from "@/components/motion/Kinetic";
 import ScrollMarquee from "@/components/motion/ScrollMarquee";
 import Underline from "@/components/motion/Underline";
+import RotatingWord from "@/components/motion/RotatingWord";
 
 export const metadata: Metadata = {
   title: "Nosotros",
@@ -20,9 +21,15 @@ const values = [
   { t: "Tecnología con criterio", d: "Herramientas propias para ordenar y dar seguimiento; las decisiones las revisa un técnico." },
 ];
 
+const timeline = [
+  { when: "Septiembre 2025", t: "Empezamos con pólizas para condominios", d: "Comenzamos la integración tecnológica con el objetivo de ofrecer pólizas de mantenimiento a condominios." },
+  { when: "Lo que descubrimos", t: "La gente quería todo en un solo lugar", d: "Vimos la necesidad de una plataforma que integrara la solicitud, la idea, el seguimiento y los precios claros." },
+  { when: "Hoy", t: "Una plataforma para clientes y técnicos", d: "Construimos BID OS para que cualquier persona pueda pedir, cotizar y seguir su obra. Nosotros somos sus primeros usuarios." },
+];
+
 const oficios = [
   ["Plomeros", "Electricistas", "Pintores", "Impermeabilizadores", "Carpinteros"],
-  ["Instaladores de piso", "Albañiles", "Herreros", "Jardineros", "Técnicos de velarias"],
+  ["Instaladores de piso", "Albañiles", "Herreros", "Jardineros", "Tablaroqueros", "Técnicos de velarias"],
 ];
 
 const team = [
@@ -43,20 +50,53 @@ export default function NosotrosPage() {
         kicker="Nosotros"
         title="Tu mantenimiento inteligente."
         accent={["inteligente."]}
-        text="Somos BID Soluciones Integrales, en Querétaro. Reunimos oficios, coordinación y tecnología para que el mantenimiento de tu inmueble deje de ser un dolor de cabeza."
+        text="Somos BID Soluciones Integrales, en Querétaro. Una plataforma que integra el mantenimiento de tu inmueble de principio a fin: desde la solicitud hasta el cierre, con precios claros."
         image="/img/g/bg-corte.webp"
         imageAlt="Técnico de BID cortando piso laminado"
         crumbs={[{ href: "/nosotros/", label: "Nosotros" }]}
       />
 
-      <section className="bg-paper py-24 md:py-32">
+      <section className="bg-paper py-24 md:py-36">
         <div className="mx-auto max-w-6xl px-5 md:px-8">
-          <h2 className="text-[clamp(30px,4.2vw,58px)] font-semibold leading-[1.08] tracking-[-0.035em]">
-            Nacimos para resolver lo que más molesta del mantenimiento: <Underline>no saber</Underline> quién va, cuánto cuesta y si va a quedar bien.
+          <h2 className="text-[clamp(34px,5.4vw,80px)] font-semibold leading-[1.02] tracking-[-0.045em]">
+            Ya pides tu <RotatingWord words={["transporte", "comida", "medicina", "flores"]} className="text-petrol" />
+            <br />
+            desde una app.
           </h2>
-          <div className="mt-12 rounded-3xl border border-dashed border-line bg-white p-7 text-muted">
-            Historia de BID pendiente de confirmar con el cliente: cómo empezó, quién la fundó, desde cuándo opera y qué la hace distinta.
-          </div>
+          <Kinetic text="¿Y el mantenimiento de tu casa?" className="mt-2 text-[clamp(34px,5.4vw,80px)] font-semibold leading-[1.02] tracking-[-0.045em] text-muted" />
+          <FadeText className="mt-10 max-w-3xl text-xl leading-relaxed text-ink/80 md:text-2xl">
+            Todas las industrias se están actualizando, pero el mantenimiento seguía funcionando como siempre: sin precios claros, sin seguimiento y sin saber quién llega. BID nace de la necesidad de una infraestructura integral para resolverlo.
+          </FadeText>
+        </div>
+      </section>
+
+      <section className="bg-ink py-24 text-white md:py-32">
+        <div className="mx-auto max-w-7xl px-5 md:px-8">
+          <Kinetic text="Cómo llegamos aquí" className="text-[clamp(34px,4.6vw,64px)] font-semibold leading-[1] tracking-[-0.04em]" />
+          <ol className="mt-14 grid gap-5 md:grid-cols-3">
+            {timeline.map((t, i) => (
+              <Reveal key={t.when} delay={i * 0.12} className="rounded-[28px] bg-white/[0.06] p-8">
+                <li className="list-none">
+                  <p className="text-lg font-semibold text-sun">{t.when}</p>
+                  <h3 className="mt-4 text-2xl font-semibold leading-tight tracking-tight">{t.t}</h3>
+                  <p className="mt-3 text-[17px] leading-relaxed text-white/70">{t.d}</p>
+                </li>
+              </Reveal>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      <section className="bg-paper py-24 md:py-32">
+        <div className="mx-auto grid max-w-7xl gap-5 px-5 md:grid-cols-2 md:px-8">
+          <Reveal className="rounded-[28px] bg-mist p-9">
+            <h3 className="text-[clamp(26px,3vw,40px)] font-semibold leading-[1.05] tracking-[-0.035em]">Para quien necesita el servicio</h3>
+            <p className="mt-4 text-lg leading-relaxed text-ink/75">Una sola plataforma desde la solicitud y la idea hasta el seguimiento, con precios claros: conoces las etapas y lo que cuesta cada una antes de empezar.</p>
+          </Reveal>
+          <Reveal delay={0.1} className="rounded-[28px] bg-petrol p-9 text-white">
+            <h3 className="text-[clamp(26px,3vw,40px)] font-semibold leading-[1.05] tracking-[-0.035em]">Para quien hace el trabajo</h3>
+            <p className="mt-4 text-lg leading-relaxed text-white/80">Herramientas para que los técnicos profesionalicen su trabajo, generen sus cotizaciones y den seguimiento. Queremos <Underline>dignificar el oficio</Underline>.</p>
+          </Reveal>
         </div>
       </section>
 

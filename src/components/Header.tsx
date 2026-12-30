@@ -49,9 +49,9 @@ export default function Header() {
           ))}
         </ul>
         <div className="ml-auto flex items-center gap-2 lg:ml-0">
-          <a href={site.appUrl} className={`hidden rounded-full px-4 py-2 text-[14px] font-medium sm:inline-block ${dark ? "text-white/80 hover:text-white" : "text-ink/75 hover:text-ink"}`}>
+          {site.appUrl && <a href={site.appUrl} className={`hidden rounded-full px-4 py-2 text-[14px] font-medium sm:inline-block ${dark ? "text-white/80 hover:text-white" : "text-ink/75 hover:text-ink"}`}>
             Mi cuenta
-          </a>
+          </a>}
           <Link href="/contacto/" className="rounded-full bg-sun px-4 py-2 text-[14px] font-semibold text-ink transition-transform hover:scale-[1.03] active:scale-95">
             Solicitar servicio
           </Link>
@@ -85,7 +85,7 @@ export default function Header() {
                   </Link>
                 </motion.li>
               ))}
-              <li><a href={site.appUrl} className="block py-3 text-lg text-muted">Mi cuenta</a></li>
+              {site.appUrl && <li><a href={site.appUrl} className="block py-3 text-lg text-muted">Mi cuenta</a></li>}
             </ul>
           </motion.div>
         )}

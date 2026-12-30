@@ -62,6 +62,8 @@ const shots = [
 ];
 
 const faqs = [
+  { q: "¿Tienen pólizas de mantenimiento?", a: "Sí. Con las pólizas para condominios empezó BID: un programa de mantenimiento con reportes, visitas y evidencia, armado según tu inmueble." },
+  { q: "¿Qué zonas cubren?", a: "Querétaro y zona conurbada." },
   { q: "¿Trabajan por evento o con programa mensual?", a: "Ambos. Podemos atender reportes puntuales o armar un programa de mantenimiento a la medida del condominio o negocio." },
   { q: "¿Cómo reciben los reportes?", a: "Por WhatsApp o desde la plataforma de BID, con folio para dar seguimiento." },
   { q: "¿Entregan evidencia para el comité?", a: "Sí, cada trabajo cierra con fotos del antes y el después y un checklist." },
@@ -73,7 +75,7 @@ export default function CondominiosPage() {
   return (
     <>
       <PageHero
-        kicker="Condominios y negocios en Querétaro"
+        kicker="Pólizas de mantenimiento para condominios y negocios"
         title="Áreas comunes en orden, sin perseguir proveedores."
         accent={["orden,"]}
         text="Centralizamos los reportes, programamos el mantenimiento y entregamos evidencia de cada trabajo para tu comité o tu dirección."

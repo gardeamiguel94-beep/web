@@ -1,20 +1,21 @@
 // Datos del negocio en un solo lugar.
-// IMPORTANTE: los valores entre corchetes los confirma BID antes de publicar.
+// Datos confirmados por BID el 29-dic-2026. Correo y horario: pendientes (no se muestran si están vacíos).
 export const site = {
   name: "BID Soluciones Integrales",
   shortName: "BID",
   tagline: "Tu mantenimiento inteligente",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://solucionesintegralesbid.com.mx",
-  appUrl: process.env.NEXT_PUBLIC_APP_URL ?? "#mi-cuenta", // host de la app Base44 (pendiente)
+  appUrl: process.env.NEXT_PUBLIC_APP_URL ?? "", // URL de la app (vacío = se ocultan los botones "Mi cuenta")
   city: "Querétaro",
   region: "Querétaro",
   country: "MX",
-  // Pendientes de BID
-  whatsapp: process.env.NEXT_PUBLIC_WHATSAPP ?? "", // solo dígitos con lada, p. ej. 5244XXXXXXXX
-  phoneLabel: "[TELÉFONO]",
-  email: "[CORREO]",
-  hours: "[HORARIO DE ATENCIÓN]",
-  areas: ["Querétaro", "[OTRAS ZONAS DE COBERTURA]"],
+  whatsapp: process.env.NEXT_PUBLIC_WHATSAPP ?? "524461067045", // solo dígitos con lada
+  phone: "+524461067045",
+  phoneLabel: "446 106 7045",
+  email: "", // pendiente: correo profesional con el dominio
+  hours: "", // pendiente
+  areas: ["Querétaro y zona conurbada"],
+  warranty: "Garantía de 1 año en todos nuestros trabajos",
 };
 
 export function whatsappLink(message = "Hola BID, necesito ayuda con un servicio de mantenimiento.") {

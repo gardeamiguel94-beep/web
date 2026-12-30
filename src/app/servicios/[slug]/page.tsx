@@ -47,7 +47,7 @@ export default async function ServicePage({ params }: PageProps<"/servicios/[slu
     <>
       <PageHero
         kicker={x.kicker}
-        title={s.title.split(":")[0].replace(` en ${site.city}`, "")}
+        title={s.name}
         text={s.answer}
         image={x.hero}
         imageAlt={s.imageAlt}
@@ -144,7 +144,8 @@ export default async function ServicePage({ params }: PageProps<"/servicios/[slu
               <ul className="mt-4 flex flex-wrap gap-2">
                 {s.priceFactors.map((p) => <li key={p} className="rounded-full border border-white/20 px-3.5 py-1.5 text-sm text-white/85">{p}</li>)}
               </ul>
-              <p className="mt-6 text-sm text-white/55">Cada cotización se entrega por escrito, con alcance y condiciones, antes de iniciar.</p>
+              <p className="mt-6 text-sm text-white/55">Cada cotización se entrega por escrito, con alcance y condiciones, antes de iniciar, y tiene vigencia de 7 días.</p>
+              <p className="mt-6 inline-flex items-center gap-2 rounded-full bg-sun px-4 py-2 text-sm font-semibold text-ink"><Check size={16} />{site.warranty}</p>
             </Reveal>
           </div>
         </div>

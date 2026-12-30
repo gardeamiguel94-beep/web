@@ -23,17 +23,18 @@ export default function ContactoPage() {
             <div className="rounded-[28px] bg-ink p-8 text-white">
               <h2 className="text-2xl font-semibold tracking-tight">Otros canales</h2>
               <ul className="mt-5 space-y-2 text-white/75">
-                <li>WhatsApp: {site.phoneLabel}</li>
-                <li>Correo: {site.email}</li>
-                <li>Horario: {site.hours}</li>
+                <li>WhatsApp y teléfono: <a className="font-semibold text-white" href={`tel:${site.phone}`}>{site.phoneLabel}</a></li>
+                {site.email && <li>Correo: {site.email}</li>}
+                {site.hours && <li>Horario: {site.hours}</li>}
                 <li>Cobertura: {site.areas.join(", ")}</li>
+                <li>{site.warranty}</li>
               </ul>
             </div>
-            <div className="rounded-[28px] border border-line bg-white p-8">
+            {site.appUrl && (<div className="rounded-[28px] border border-line bg-white p-8">
               <h2 className="text-xl font-semibold tracking-tight">¿Ya eres cliente?</h2>
               <p className="mt-2 text-muted">Consulta tus servicios, cotizaciones y evidencia en tu cuenta.</p>
               <a href={site.appUrl} className="mt-4 inline-block font-semibold text-petrol underline underline-offset-4">Ir a mi cuenta</a>
-            </div>
+            </div>)}
           </aside>
         </div>
       </section>

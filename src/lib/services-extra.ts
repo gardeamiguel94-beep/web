@@ -155,7 +155,7 @@ export const extras: Record<string, ServiceExtra> = {
     kicker: "Carpintería y pisos en Querétaro",
     intro: [
       "Un piso laminado bien instalado depende del firme: si está desnivelado o húmedo, las tablas se levantan o truenan. Lo mismo un closet: si las medidas no se toman con cuidado, las puertas no cierran.",
-      "Medimos, revisamos el firme y te proponemos material y acabado. Instalamos piso laminado, zoclos y transiciones, y fabricamos o reparamos closets, gabinetes, puertas y muebles a la medida.",
+      "Medimos, revisamos el firme y te proponemos material y acabado. Instalamos piso laminado, zoclos y transiciones, y fabricamos o reparamos closets, gabinetes, puertas y muebles a la medida. También instalamos persianas.",
     ],
     process: [
       { t: "Medición y revisión", d: "Medidas exactas, nivel y humedad del firme, puertas y marcos que hay que ajustar." },
@@ -259,7 +259,7 @@ export const extras: Record<string, ServiceExtra> = {
     kicker: "Limpieza e hidrolavado en Querétaro",
     intro: [
       "El polvo, el hollín y el moho van apagando fachadas, bardas y pisos exteriores. Un hidrolavado bien hecho recupera la superficie y la deja lista para pintar o sellar.",
-      "Usamos la presión adecuada para cada material, para limpiar sin dañar aplanados ni juntas, y coordinamos el trabajo en horarios que no afecten tu operación. También damos mantenimiento a jardines y áreas verdes.",
+      "Usamos la presión adecuada para cada material, para limpiar sin dañar aplanados ni juntas, y coordinamos el trabajo en horarios que no afecten tu operación.",
     ],
     process: [
       { t: "Revisión del área", d: "Tipo de superficie, nivel de suciedad, tomas de agua y drenaje." },
@@ -281,9 +281,144 @@ export const extras: Record<string, ServiceExtra> = {
     gallery: [
       { src: g("limpieza-e-hidrolavado", 1), alt: "Muro a medio hidrolavar: la mitad limpia contrasta con la sucia", note: "Antes y después" },
       { src: g("limpieza-e-hidrolavado", 2), alt: "Hidrolavado de barda en estacionamiento" },
-      { src: g("limpieza-e-hidrolavado", 3), alt: "Patio con hojas antes del mantenimiento de jardín", note: "Antes" },
-      { src: g("limpieza-e-hidrolavado", 4), alt: "Jardín con pasto y área limpia", note: "Después" },
       { src: g("limpieza-e-hidrolavado", 5), alt: "Técnico trabajando en barda perimetral" },
+    ],
+  },
+  "tablaroca-y-durock": {
+    hero: g("tablaroca-y-durock", 1),
+    heroPosition: "center 40%",
+    kicker: "Tablaroca y durock en Querétaro",
+    intro: [
+      "Un muro de tablaroca bien hecho no se nota: no truena, no se agrieta en las uniones y aguanta lo que le cuelgues. La diferencia está en la estructura, los refuerzos y el panel correcto para cada zona.",
+      "Usamos tablaroca en interiores secos, panel antihumedad en cocinas y baños, y durock donde hay agua o intemperie. Dejamos previstos refuerzos e instalaciones antes de cerrar, para no tener que abrir después.",
+    ],
+    process: [
+      { t: "Medición y propuesta", d: "Qué quieres lograr, medidas y qué va dentro del muro o plafón.", get: "propuesta con tipo de panel" },
+      { t: "Cotización", d: "Metros, panel, refuerzos y acabado por escrito.", get: "cotización por escrito" },
+      { t: "Estructura", d: "Canales, postes y refuerzos donde irán muebles, tele o repisas." },
+      { t: "Paneles y acabado", d: "Colocación, cinta, compuesto y lijado, listo para pintar." },
+      { t: "Entrega", d: "Revisión de nivel y plomo, limpieza y fotos.", get: "evidencia y garantía de 1 año" },
+    ],
+    cases: [
+      { who: "Casa", text: "Dividir una recámara, hacer un vestidor, plafones nuevos, cajillos para luz o cortineros." },
+      { who: "Condominio", text: "Plafones de pasillos y áreas comunes, reparación de plafones dañados por filtraciones." },
+      { who: "Negocio", text: "Divisiones de oficina, cuartos de bodega, muros para exhibición en locales." },
+    ],
+    prevention: [
+      "Si un plafón se mancha, revisa primero la azotea o la tubería de arriba.",
+      "Pide refuerzos antes de cerrar el muro si vas a colgar algo pesado.",
+      "En baños y exteriores usa durock o panel antihumedad, no tablaroca común.",
+    ],
+    gallery: [
+      { src: g("tablaroca-y-durock", 1), alt: "Técnico trabajando en un muro con estructura y paneles" },
+      { src: g("tablaroca-y-durock", 2), alt: "Plafón desprendido por humedad", note: "Problema típico" },
+      { src: g("tablaroca-y-durock", 3), alt: "Plafón con manchas y desprendimiento", note: "Problema típico" },
+      { src: g("tablaroca-y-durock", 4), alt: "Muro terminado con pantalla montada", note: "Terminado" },
+      { src: g("tablaroca-y-durock", 5), alt: "Preparación de muros interiores" },
+      { src: g("tablaroca-y-durock", 6), alt: "Plafón terminado con instalación de iluminación" },
+    ],
+  },
+  "albanileria-y-concreto": {
+    hero: g("albanileria-y-concreto", 1),
+    heroPosition: "center 55%",
+    kicker: "Albañilería y concreto en Querétaro",
+    intro: [
+      "Un muro o una losa se hacen una vez: si el armado, el colado o el curado quedan mal, el problema aparece años después como grietas, hundimientos o filtraciones.",
+      "Trabajamos ampliaciones y remodelaciones por etapas: cimentación, castillos y cadenas, muros, cimbra, armado, colado y acabados. Cada etapa se cotiza por escrito y se documenta con fotos antes de tapar lo que no se verá después.",
+    ],
+    process: [
+      { t: "Visita y levantamiento", d: "Medidas, terreno, qué existe y qué se quiere construir." },
+      { t: "Cotización por etapas", d: "Cada etapa con su alcance, material y tiempo estimado.", get: "cotización por etapas" },
+      { t: "Estructura", d: "Excavación, cimentación, castillos, cadenas y armados de acero." },
+      { t: "Colado y muros", d: "Cimbra, colado de losa o firme, levantamiento de muros y curado." },
+      { t: "Acabados y entrega", d: "Aplanados, limpieza de obra y fotos de cada etapa.", get: "evidencia y garantía de 1 año" },
+    ],
+    cases: [
+      { who: "Casa", text: "Cuarto o baño extra, cochera, terraza techada, barda, firme de patio." },
+      { who: "Condominio", text: "Bardas perimetrales, cuartos de máquinas, banquetas y firmes de estacionamiento." },
+      { who: "Negocio", text: "Adecuación de locales, muros divisorios de block y bases para equipo." },
+    ],
+    prevention: [
+      "Documenta con fotos el armado antes del colado: después ya no se ve.",
+      "Respeta el curado del concreto; acelerarlo provoca grietas.",
+      "Si la ampliación es grande, consulta si requiere licencia antes de empezar.",
+    ],
+    gallery: [
+      { src: g("albanileria-y-concreto", 1), alt: "Armado de acero para losa antes del colado", note: "En proceso" },
+      { src: g("albanileria-y-concreto", 2), alt: "Castillos de varilla listos para colar" },
+      { src: g("albanileria-y-concreto", 3), alt: "Muro de block en levantamiento" },
+      { src: g("albanileria-y-concreto", 4), alt: "Firme de concreto recién colado en patio", note: "Terminado" },
+      { src: g("albanileria-y-concreto", 5), alt: "Cimbra de madera durante una ampliación" },
+      { src: g("albanileria-y-concreto", 6), alt: "Excavación para cimentación" },
+      { src: g("albanileria-y-concreto", 7), alt: "Demolición y retiro de escombro" },
+      { src: g("albanileria-y-concreto", 8), alt: "Estructura de cimbra en patio" },
+    ],
+  },
+  herreria: {
+    hero: g("herreria", 3),
+    heroPosition: "center 40%",
+    kicker: "Herrería en Querétaro",
+    intro: [
+      "La herrería trabaja a la intemperie: si no lleva el perfil adecuado, buenas soldaduras y primario anticorrosivo, en poco tiempo se oxida, se descuadra o deja de cerrar.",
+      "Fabricamos a la medida e instalamos rejas, portones, protecciones, barandales, bases para tinacos y calentadores, y estructuras o techumbres metálicas. También reparamos la herrería que ya tienes.",
+    ],
+    process: [
+      { t: "Medición y diseño", d: "Medidas exactas y propuesta de diseño y material." },
+      { t: "Cotización", d: "Perfil, acabado, pintura e instalación por escrito.", get: "cotización por escrito" },
+      { t: "Fabricación", d: "Corte, soldadura y primario anticorrosivo." },
+      { t: "Instalación", d: "Anclaje, nivelación y ajuste de bisagras o rieles." },
+      { t: "Entrega", d: "Pintura final si está cotizada, limpieza y fotos.", get: "evidencia y garantía de 1 año" },
+    ],
+    cases: [
+      { who: "Casa", text: "Protecciones de ventanas, portón de cochera, barandal de escalera, base para tinaco." },
+      { who: "Condominio", text: "Rejas perimetrales, accesos, barandales comunes y estructuras en azoteas." },
+      { who: "Negocio", text: "Cortinas y protecciones de local, techumbres y estructuras para equipo." },
+    ],
+    prevention: [
+      "Repinta la herrería exterior antes de que aparezca el óxido.",
+      "Lubrica bisagras y rieles de portones cada pocos meses.",
+      "Revisa anclajes de bases de tinacos: soportan mucho peso.",
+    ],
+    gallery: [
+      { src: g("herreria", 1), alt: "Techumbre y estructura metálica en patio" },
+      { src: g("herreria", 2), alt: "Herrero soldando una estructura" },
+      { src: g("herreria", 3), alt: "Estructura metálica en azotea" },
+      { src: g("herreria", 4), alt: "Base metálica para tinaco", note: "Terminado" },
+      { src: g("herreria", 5), alt: "Instalación de reja en acceso" },
+      { src: g("herreria", 6), alt: "Protección de herrería en ventana" },
+    ],
+  },
+  jardineria: {
+    hero: g("jardineria", 3),
+    kicker: "Jardinería en Querétaro",
+    intro: [
+      "Un jardín descuidado se nota rápido: hierba, hojas, ramas que invaden muros y techos, y pasto seco. Con un mantenimiento programado se mantiene sin que tengas que estar pendiente.",
+      "Damos mantenimiento a jardines de casas y a áreas verdes de condominios y negocios: poda, deshierbe, limpieza, retiro de residuos y renovación de pasto y plantas, como servicio único o mensual.",
+    ],
+    process: [
+      { t: "Revisión del área", d: "Metros, tipo de plantas y qué necesita atención." },
+      { t: "Cotización", d: "Servicio único o programado, con frecuencia y alcance.", get: "cotización por escrito" },
+      { t: "Poda y limpieza", d: "Poda de arbustos y árboles bajos, deshierbe y limpieza." },
+      { t: "Retiro de residuos", d: "Nos llevamos la basura verde." },
+      { t: "Entrega", d: "Fotos del antes y el después.", get: "evidencia del trabajo" },
+    ],
+    cases: [
+      { who: "Casa", text: "Patios, jardines frontales y traseros, pasto y macetas." },
+      { who: "Condominio", text: "Áreas verdes comunes, camellones internos y accesos." },
+      { who: "Negocio", text: "Jardineras de fachada, accesos y estacionamientos." },
+    ],
+    prevention: [
+      "Poda antes de que las ramas toquen muros, techos o cables.",
+      "Riega temprano o al atardecer para aprovechar el agua.",
+      "Retira hojas de azoteas y bajantes para que no se tapen.",
+    ],
+    gallery: [
+      { src: g("jardineria", 1), alt: "Jardín con pasto después del mantenimiento", note: "Después" },
+      { src: g("jardineria", 2), alt: "Patio con hojas antes del mantenimiento", note: "Antes" },
+      { src: g("jardineria", 3), alt: "Andador en jardín con plantas" },
+      { src: g("jardineria", 4), alt: "Técnico trabajando en jardinera" },
+      { src: g("jardineria", 5), alt: "Retiro de plantas secas" },
+      { src: g("jardineria", 6), alt: "Patio con jardinera" },
     ],
   },
 };

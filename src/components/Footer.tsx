@@ -35,10 +35,11 @@ export default function Footer() {
           <p className="text-sm font-semibold text-white/50">Contacto</p>
           <ul className="mt-4 space-y-2 text-sm">
             <li><Link className="hover:text-white" href="/contacto/">Solicitar servicio</Link></li>
-            <li>{site.phoneLabel}</li>
-            <li>{site.email}</li>
-            <li>{site.hours}</li>
-            <li><a className="hover:text-white" href={site.appUrl}>Mi cuenta</a></li>
+            <li><a className="hover:text-white" href={`tel:${site.phone}`}>{site.phoneLabel}</a></li>
+            {site.email && <li><a className="hover:text-white" href={`mailto:${site.email}`}>{site.email}</a></li>}
+            {site.hours && <li>{site.hours}</li>}
+            <li>{site.areas.join(", ")}</li>
+            {site.appUrl && <li><a className="hover:text-white" href={site.appUrl}>Mi cuenta</a></li>}
           </ul>
         </div>
       </div>

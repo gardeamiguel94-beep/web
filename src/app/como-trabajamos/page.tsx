@@ -31,7 +31,16 @@ const docs = [
   { t: "Evidencia y cierre", d: "Fotos del antes y el después, checklist y tu visto bueno para cerrar el servicio." },
 ];
 
+const terms = [
+  { big: "50 / 50", t: "Anticipo y saldo", d: "50% para iniciar y 50% al terminar el trabajo." },
+  { big: "Por etapas", t: "Obras grandes", d: "En trabajos grandes el pago se divide por etapas, conforme avanza la obra." },
+  { big: "7 días", t: "Vigencia de la cotización", d: "Tienes 7 días para aprobarla con los precios cotizados." },
+  { big: "1 año", t: "Garantía", d: "Todos nuestros trabajos tienen garantía de 1 año." },
+];
+
 const faqs = [
+  { q: "¿Cómo se paga?", a: "Por transferencia: 50% de anticipo y 50% al terminar. En obras grandes el pago se divide por etapas." },
+  { q: "¿Los trabajos tienen garantía?", a: "Sí, todos nuestros trabajos tienen garantía de 1 año." },
   { q: "¿Tengo que estar presente durante el trabajo?", a: "No siempre. Lo acordamos contigo; con el seguimiento y las fotos sabes en qué va aunque no estés." },
   { q: "¿Qué pasa si durante el trabajo aparece algo que no estaba en la cotización?", a: "Te avisamos, te explicamos qué encontramos y te cotizamos el extra por escrito. Nada adicional se hace sin tu aprobación." },
   { q: "¿Puedo pedir varios servicios a la vez?", a: "Sí. Los coordinamos en un solo servicio, con una sola cotización y un solo responsable." },
@@ -79,6 +88,21 @@ export default function ComoTrabajamosPage() {
               <Reveal key={d.t} delay={(i % 2) * 0.1} className="rounded-[28px] border border-line bg-white p-8">
                 <h3 className="text-2xl font-semibold tracking-tight">{d.t}</h3>
                 <p className="mt-2 text-[17px] leading-relaxed text-muted">{d.d}</p>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-ink py-24 text-white md:py-32">
+        <div className="mx-auto max-w-7xl px-5 md:px-8">
+          <Kinetic text="Pagos claros y garantía" accent={["garantía"]} className="text-[clamp(34px,4.6vw,64px)] font-semibold leading-[1] tracking-[-0.04em]" />
+          <div className="mt-12 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+            {terms.map((t, i) => (
+              <Reveal key={t.t} delay={i * 0.08} className="rounded-[28px] bg-white/[0.06] p-7">
+                <p className="text-[clamp(28px,3vw,40px)] font-semibold leading-none tracking-tight text-sun">{t.big}</p>
+                <h3 className="mt-5 text-xl font-semibold">{t.t}</h3>
+                <p className="mt-2 text-white/70">{t.d}</p>
               </Reveal>
             ))}
           </div>

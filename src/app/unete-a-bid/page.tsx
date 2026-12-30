@@ -12,13 +12,13 @@ export const metadata: Metadata = {
   alternates: { canonical: "/unete-a-bid/" },
 };
 
-const oficios = ["Plomería", "Electricidad", "Pintura", "Impermeabilización", "Carpintería", "Instalación de pisos", "Albañilería", "Herrería", "Jardinería"];
+const oficios = ["Plomería", "Electricidad", "Pintura", "Impermeabilización", "Carpintería", "Instalación de pisos", "Tablaroca y durock", "Albañilería", "Herrería", "Jardinería", "Persianas"];
 
 const offer = [
-  { t: "Trabajo con alcance definido", d: "Llegas sabiendo qué se va a hacer, con qué material y qué aprobó el cliente." },
+  { t: "Profesionaliza tu trabajo", d: "Cotizaciones claras por etapas, checklist y evidencia de cada trabajo desde tu celular." },
+  { t: "Incentivos claros", d: "Sabes desde el inicio qué se va a hacer y cuáles son las condiciones del trabajo." },
+  { t: "Tiempos flexibles", d: "Organizas tus servicios según tu disponibilidad y tu zona." },
   { t: "Cliente informado", d: "El cliente ya conoce la cotización y las condiciones antes de que llegues." },
-  { t: "Todo desde tu celular", d: "Etapas, checklist y fotos de evidencia en la app." },
-  { t: "Beneficios y requisitos", d: "Pendientes de confirmar con BID." },
 ];
 
 const steps = [
@@ -35,7 +35,7 @@ export default function UnetePage() {
         kicker="Únete a BID"
         title="Tu oficio, con trabajo organizado."
         accent={["organizado."]}
-        text="Buscamos técnicos responsables en Querétaro. Nosotros coordinamos clientes, cotizaciones y seguimiento; tú te enfocas en hacer buen trabajo."
+        text="Buscamos técnicos responsables en Querétaro y zona conurbada. Queremos profesionalizar el trabajo y dignificar el oficio: tú haces buen trabajo, la plataforma te ayuda con cotizaciones y seguimiento."
         image="/img/g/bg-herreria.webp"
         imageAlt="Técnico trazando cortes sobre madera en obra"
         crumbs={[{ href: "/unete-a-bid/", label: "Únete a BID" }]}
@@ -61,6 +61,17 @@ export default function UnetePage() {
               </Reveal>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="bg-petrol py-24 text-white md:py-32">
+        <div className="mx-auto grid max-w-7xl items-center gap-10 px-5 md:grid-cols-[1.2fr_0.8fr] md:px-8">
+          <div>
+            <p className="text-lg font-medium text-sun">Para arquitectos y maestros de obra</p>
+            <Kinetic text="Genera tus propias cotizaciones." className="mt-3 text-[clamp(34px,4.8vw,68px)] font-semibold leading-[1] tracking-[-0.045em]" />
+            <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/75">Estamos construyendo BID OS para que cualquier arquitecto o maestro de obra pueda armar cotizaciones por etapas, con precios claros, y dar seguimiento a sus obras. Nosotros somos sus primeros usuarios.</p>
+          </div>
+          <a href={whatsappLink("Hola BID, soy arquitecto / maestro de obra y quiero conocer la plataforma.")} target="_blank" rel="noopener noreferrer" className="justify-self-start rounded-full bg-sun px-7 py-4 font-semibold text-ink transition-transform hover:scale-[1.03] md:justify-self-end">Quiero conocer la plataforma</a>
         </div>
       </section>
 

@@ -11,7 +11,9 @@ import CtaBand from "@/components/CtaBand";
 import ScrollMarquee from "@/components/motion/ScrollMarquee";
 
 const faqs = [
-  { q: "¿En qué zonas de Querétaro trabajan?", a: "Atendemos casas, condominios y negocios en Querétaro. Escríbenos con tu zona y te confirmamos cobertura y disponibilidad." },
+  { q: "¿En qué zonas trabajan?", a: "En Querétaro y zona conurbada, para casas, condominios y negocios." },
+  { q: "¿Los trabajos tienen garantía?", a: "Sí, todos nuestros trabajos tienen garantía de 1 año." },
+  { q: "¿Cómo se paga?", a: "Por transferencia: 50% de anticipo y 50% al terminar. En obras grandes se paga por etapas. Las cotizaciones tienen vigencia de 7 días." },
   { q: "¿Cómo se cotiza un servicio?", a: "Nos cuentas el problema (con fotos si puedes), lo revisamos y te enviamos una cotización por escrito con lo que incluye, lo que no y las condiciones." },
   { q: "¿Qué pasa si no sé qué tipo de técnico necesito?", a: "No hace falta saberlo. Describe lo que ves y nosotros identificamos qué oficio o combinación de oficios se necesita." },
   { q: "¿Cómo sigo el avance de mi servicio?", a: "Desde tu cuenta de BID ves el estado del servicio, el cronograma y la evidencia, y puedes pedir ayuda por WhatsApp con tu folio." },
