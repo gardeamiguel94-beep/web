@@ -32,3 +32,7 @@ body {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
 }
+
+/* Oculta el botón de play nativo de iOS en el video del héroe (usamos uno propio que sí funciona) */
+.hero-video::-webkit-media-controls-start-playback-button { display: none !important; -webkit-appearance: none; }
+.hero-video::-webkit-media-controls { display: none !important; }

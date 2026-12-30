@@ -35,12 +35,12 @@ const terms = [
   { big: "50 / 50", t: "Anticipo y saldo", d: "50% para iniciar y 50% al terminar el trabajo." },
   { big: "Por etapas", t: "Obras grandes", d: "En trabajos grandes el pago se divide por etapas, conforme avanza la obra." },
   { big: "7 días", t: "Vigencia de la cotización", d: "Tienes 7 días para aprobarla con los precios cotizados." },
-  { big: "1 año", t: "Garantía", d: "Todos nuestros trabajos tienen garantía de 1 año." },
+  { big: "90 días", t: "Garantía mínima", d: "Todos nuestros trabajos tienen garantía mínima de 90 días; algunos trabajos tienen un periodo mayor, por escrito." },
 ];
 
 const faqs = [
   { q: "¿Cómo se paga?", a: "Por transferencia: 50% de anticipo y 50% al terminar. En obras grandes el pago se divide por etapas." },
-  { q: "¿Los trabajos tienen garantía?", a: "Sí, todos nuestros trabajos tienen garantía de 1 año." },
+  { q: "¿Los trabajos tienen garantía?", a: "Sí. Todos nuestros trabajos tienen garantía mínima de 90 días; según el trabajo puede ser mayor y queda por escrito en la cotización." },
   { q: "¿Tengo que estar presente durante el trabajo?", a: "No siempre. Lo acordamos contigo; con el seguimiento y las fotos sabes en qué va aunque no estés." },
   { q: "¿Qué pasa si durante el trabajo aparece algo que no estaba en la cotización?", a: "Te avisamos, te explicamos qué encontramos y te cotizamos el extra por escrito. Nada adicional se hace sin tu aprobación." },
   { q: "¿Puedo pedir varios servicios a la vez?", a: "Sí. Los coordinamos en un solo servicio, con una sola cotización y un solo responsable." },

@@ -1,6 +1,6 @@
 # BID Soluciones Integrales
 
-> Mantenimiento coordinado y documentado para casas, condominios y negocios en Querétaro y zona conurbada, México. Una plataforma que integra la solicitud, la cotización por etapas con precios claros, el seguimiento y el cierre con evidencia. Garantía de 1 año en todos los trabajos. WhatsApp y teléfono: 446 106 7045.
+> Mantenimiento coordinado y documentado para casas, condominios y negocios en Querétaro y zona conurbada, México. Una plataforma que integra la solicitud, la cotización por etapas con precios claros, el seguimiento y el cierre con evidencia. Garantía mínima de 90 días en todos los trabajos. WhatsApp y teléfono: 446 106 7045.
 
 ## Servicios
 - [Plomería](/servicios/plomeria/): fugas, drenajes, tinacos, calentadores, regaderas.
@@ -20,7 +20,7 @@
 - [Condominios y negocios](/condominios/): pólizas de mantenimiento, reportes con folio y evidencia para el comité.
 
 ## Cómo funciona
-- [Cómo trabajamos](/como-trabajamos/): cotización por escrito con vigencia de 7 días, pago 50% anticipo y 50% al terminar (por etapas en obras grandes), garantía de 1 año.
+- [Cómo trabajamos](/como-trabajamos/): cotización por escrito con vigencia de 7 días, pago 50% anticipo y 50% al terminar (por etapas en obras grandes), garantía mínima de 90 días.
 - [Tecnología](/tecnologia/): BID OS, Home Scan, BIDAI.
 - [Únete a BID](/unete-a-bid/): técnicos, arquitectos y maestros de obra.
 

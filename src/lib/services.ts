@@ -69,7 +69,7 @@ export const services: Service[] = [
       { q: "¿Pueden encontrar una fuga sin romper todo el muro?", a: "Primero revisamos síntomas, presión y humedad para acotar la zona y abrir lo mínimo necesario. Te explicamos el método antes de empezar." },
       { q: "¿Atienden urgencias de plomería?", a: "Escríbenos por WhatsApp con fotos o video del problema; te decimos qué hacer mientras llega el técnico y coordinamos la visita según disponibilidad." },
       { q: "¿Me dan la cotización antes de trabajar?", a: "Sí. Siempre recibes una cotización por escrito con lo que incluye y lo que no, antes de iniciar. La cotización tiene vigencia de 7 días." },
-      { q: "¿El trabajo tiene garantía?", a: "Sí, todos nuestros trabajos tienen garantía de 1 año." },
+      { q: "¿El trabajo tiene garantía?", a: "Sí. Todos nuestros trabajos tienen garantía mínima de 90 días; según el trabajo puede ser mayor y queda por escrito en la cotización." },
       { q: "¿Trabajan en condominios y negocios?", a: "Sí, atendemos casas, áreas comunes de condominios, locales y oficinas." },
     ],
     related: ["impermeabilizacion", "remodelacion", "electricidad"],
@@ -220,7 +220,7 @@ export const services: Service[] = [
     imageAlt: "Instalador colocando piso laminado en una recámara",
     title: "Piso laminado, muebles a la medida y persianas en Querétaro",
     description:
-      "Instalación de piso laminado (también sobre piso existente), muebles a la medida, closets, gabinetes, puertas y persianas en Querétaro. Cotización por escrito y garantía de 1 año.",
+      "Instalación de piso laminado (también sobre piso existente), muebles a la medida, closets, gabinetes, puertas y persianas en Querétaro. Cotización por escrito y garantía.",
     answer:
       "Instalamos piso laminado, fabricamos muebles a la medida, closets y gabinetes, e instalamos puertas y persianas en Querétaro. El laminado puede ir sobre el piso existente si está nivelado; lo revisamos antes y te lo indicamos en la cotización.",
     signals: [
@@ -332,7 +332,7 @@ export const services: Service[] = [
     imageAlt: "Técnico armando un muro de tablaroca con estructura metálica",
     title: "Tablaroca y durock en Querétaro: muros, plafones y divisiones",
     description:
-      "Instalación y reparación de tablaroca y durock en Querétaro: muros divisorios, plafones, nichos, cajillos y muros exteriores. Cotización por escrito y garantía de 1 año.",
+      "Instalación y reparación de tablaroca y durock en Querétaro: muros divisorios, plafones, nichos, cajillos y muros exteriores. Cotización por escrito y garantía.",
     answer:
       "En BID instalamos y reparamos tablaroca y durock en casas, condominios y negocios de Querétaro: muros divisorios, plafones, cajillos, nichos y muros en zonas húmedas o exteriores. Te cotizamos por escrito y entregamos con evidencia.",
     signals: [
@@ -381,7 +381,7 @@ export const services: Service[] = [
     imageAlt: "Armado de acero listo para el colado de una losa",
     title: "Albañilería en Querétaro: muros, losas, firmes y colados",
     description:
-      "Albañilería en Querétaro: levantamiento de muros, castillos y cadenas, losas, firmes y colados de concreto para ampliaciones y remodelaciones. Cotización por etapas y garantía de 1 año.",
+      "Albañilería en Querétaro: levantamiento de muros, castillos y cadenas, losas, firmes y colados de concreto para ampliaciones y remodelaciones. Cotización por etapas y garantía.",
     answer:
       "En BID hacemos albañilería para casas, condominios y negocios en Querétaro: levantamos muros, armamos castillos y cadenas, colamos losas y firmes de concreto. Trabajamos ampliaciones y remodelaciones; no hacemos obra civil de gran escala.",
     signals: [
@@ -430,7 +430,7 @@ export const services: Service[] = [
     imageAlt: "Herrero armando una estructura metálica en azotea",
     title: "Herrería en Querétaro: rejas, portones y estructuras",
     description:
-      "Herrería en Querétaro: fabricación e instalación de rejas, portones, protecciones, barandales, bases para tinacos y estructuras metálicas. Cotización por escrito y garantía de 1 año.",
+      "Herrería en Querétaro: fabricación e instalación de rejas, portones, protecciones, barandales, bases para tinacos y estructuras metálicas. Cotización por escrito y garantía.",
     answer:
       "En BID fabricamos, instalamos y reparamos herrería en Querétaro: rejas, portones, protecciones, barandales, bases para tinacos y techumbres o estructuras metálicas, con cotización por escrito y evidencia del trabajo.",
     signals: [

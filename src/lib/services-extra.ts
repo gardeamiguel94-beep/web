@@ -219,7 +219,7 @@ export const extras: Record<string, ServiceExtra> = {
       { src: g("remodelacion", 7), alt: "Armado de acero para losa", note: "En proceso" },
       { src: g("remodelacion", 8), alt: "Soldadura de estructura metálica" },
       { src: g("remodelacion", 9), alt: "Estructura metálica en azotea" },
-      { src: g("remodelacion", 10), alt: "Cocina con muebles oscuros y campana", note: "Terminado" },
+      { src: g("remodelacion", 10), alt: "Obra de remodelación con acabados en proceso", note: "En proceso" },
     ],
   },
   "velarias-y-sombras": {
@@ -297,7 +297,7 @@ export const extras: Record<string, ServiceExtra> = {
       { t: "Cotización", d: "Metros, panel, refuerzos y acabado por escrito.", get: "cotización por escrito" },
       { t: "Estructura", d: "Canales, postes y refuerzos donde irán muebles, tele o repisas." },
       { t: "Paneles y acabado", d: "Colocación, cinta, compuesto y lijado, listo para pintar." },
-      { t: "Entrega", d: "Revisión de nivel y plomo, limpieza y fotos.", get: "evidencia y garantía de 1 año" },
+      { t: "Entrega", d: "Revisión de nivel y plomo, limpieza y fotos.", get: "evidencia y garantía" },
     ],
     cases: [
       { who: "Casa", text: "Dividir una recámara, hacer un vestidor, plafones nuevos, cajillos para luz o cortineros." },
@@ -331,7 +331,7 @@ export const extras: Record<string, ServiceExtra> = {
       { t: "Cotización por etapas", d: "Cada etapa con su alcance, material y tiempo estimado.", get: "cotización por etapas" },
       { t: "Estructura", d: "Excavación, cimentación, castillos, cadenas y armados de acero." },
       { t: "Colado y muros", d: "Cimbra, colado de losa o firme, levantamiento de muros y curado." },
-      { t: "Acabados y entrega", d: "Aplanados, limpieza de obra y fotos de cada etapa.", get: "evidencia y garantía de 1 año" },
+      { t: "Acabados y entrega", d: "Aplanados, limpieza de obra y fotos de cada etapa.", get: "evidencia y garantía" },
     ],
     cases: [
       { who: "Casa", text: "Cuarto o baño extra, cochera, terraza techada, barda, firme de patio." },
@@ -367,7 +367,7 @@ export const extras: Record<string, ServiceExtra> = {
       { t: "Cotización", d: "Perfil, acabado, pintura e instalación por escrito.", get: "cotización por escrito" },
       { t: "Fabricación", d: "Corte, soldadura y primario anticorrosivo." },
       { t: "Instalación", d: "Anclaje, nivelación y ajuste de bisagras o rieles." },
-      { t: "Entrega", d: "Pintura final si está cotizada, limpieza y fotos.", get: "evidencia y garantía de 1 año" },
+      { t: "Entrega", d: "Pintura final si está cotizada, limpieza y fotos.", get: "evidencia y garantía" },
     ],
     cases: [
       { who: "Casa", text: "Protecciones de ventanas, portón de cochera, barandal de escalera, base para tinaco." },

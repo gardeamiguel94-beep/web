@@ -13,9 +13,9 @@ export const site = {
   phone: "+524461067045",
   phoneLabel: "446 106 7045",
   email: "", // pendiente: correo profesional con el dominio
-  hours: "", // pendiente
+  hours: "8:00 a 20:00 h", // dato de BID; días por confirmar
   areas: ["Querétaro y zona conurbada"],
-  warranty: "Garantía de 1 año en todos nuestros trabajos",
+  warranty: "Garantía mínima de 90 días en todos nuestros trabajos",
 };
 
 export function whatsappLink(message = "Hola BID, necesito ayuda con un servicio de mantenimiento.") {

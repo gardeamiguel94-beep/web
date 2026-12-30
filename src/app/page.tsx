@@ -12,7 +12,7 @@ import ScrollMarquee from "@/components/motion/ScrollMarquee";
 
 const faqs = [
   { q: "¿En qué zonas trabajan?", a: "En Querétaro y zona conurbada, para casas, condominios y negocios." },
-  { q: "¿Los trabajos tienen garantía?", a: "Sí, todos nuestros trabajos tienen garantía de 1 año." },
+  { q: "¿Los trabajos tienen garantía?", a: "Sí. Todos nuestros trabajos tienen garantía mínima de 90 días; según el trabajo puede ser mayor y queda por escrito en la cotización." },
   { q: "¿Cómo se paga?", a: "Por transferencia: 50% de anticipo y 50% al terminar. En obras grandes se paga por etapas. Las cotizaciones tienen vigencia de 7 días." },
   { q: "¿Cómo se cotiza un servicio?", a: "Nos cuentas el problema (con fotos si puedes), lo revisamos y te enviamos una cotización por escrito con lo que incluye, lo que no y las condiciones." },
   { q: "¿Qué pasa si no sé qué tipo de técnico necesito?", a: "No hace falta saberlo. Describe lo que ves y nosotros identificamos qué oficio o combinación de oficios se necesita." },

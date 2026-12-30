@@ -35,7 +35,6 @@ const oficios = [
 const team = [
   { src: "/img/g/general-1.webp", alt: "Técnico de BID revisando un patio con el cliente" },
   { src: "/img/g/general-2.webp", alt: "Técnico trazando cortes en obra" },
-  { src: "/img/g/general-3.webp", alt: "Técnico trabajando en un baño" },
   { src: "/img/g/general-5.webp", alt: "Técnico preparando material en obra" },
   { src: "/img/g/general-6.webp", alt: "Técnico trabajando en altura con escalera" },
   { src: "/img/g/general-7.webp", alt: "Técnico revisando un muro interior" },

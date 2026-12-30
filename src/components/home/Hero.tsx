@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { motion, useReducedMotion, useScroll, useTransform } from "motion/react";
 import Image from "next/image";
 import { whatsappLink } from "@/lib/site";
@@ -63,8 +63,8 @@ export default function Hero() {
               Un solo responsable para tu inmueble: revisa, te cotiza por escrito, coordina al técnico y te deja evidencia de cada paso.
             </p>
             <div className="flex flex-wrap gap-3">
-              <Link href="/contacto/" className="rounded-full bg-sun px-6 py-3.5 font-semibold text-ink transition-transform hover:scale-[1.03] active:scale-95">
-                Solicitar servicio
+              <Link href="/servicios/" className="rounded-full bg-sun px-6 py-3.5 font-semibold text-ink transition-transform hover:scale-[1.03] active:scale-95">
+                Ver servicios
               </Link>
               <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="rounded-full border border-white/30 px-6 py-3.5 font-semibold text-white transition-colors hover:bg-white/10">
                 Escribir por WhatsApp
@@ -77,17 +77,7 @@ export default function Hero() {
           style={reduce ? {} : { scale, borderRadius: radius }}
           className="relative mx-auto mt-12 aspect-video w-full max-w-[1400px] origin-top overflow-hidden md:mt-16"
         >
-          <video
-            className="h-full w-full object-cover"
-            src="/media/bid-trabajo.mp4"
-            poster="/media/bid-trabajo-poster.webp"
-            autoPlay={!reduce}
-            muted
-            loop
-            playsInline
-            preload="metadata"
-            aria-label="Técnicos de BID instalando piso laminado y sellando zoclos"
-          />
+          <HeroVideo autoPlay={!reduce} />
           <div className="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/10 to-transparent" aria-hidden="true" />
           <motion.p
             style={reduce ? {} : { opacity: captionOpacity }}
@@ -98,5 +88,51 @@ export default function Hero() {
         </motion.div>
       </div>
     </section>
+  );
+}
+
+/**
+ * Video del héroe. Intenta reproducirse solo; si el celular lo bloquea (p. ej. iPhone en
+ * modo de bajo consumo), muestra un botón propio que sí lo reproduce al tocarlo.
+ */
+function HeroVideo({ autoPlay }: { autoPlay: boolean }) {
+  const ref = useRef<HTMLVideoElement>(null);
+  const [blocked, setBlocked] = useState(false);
+  useEffect(() => {
+    const v = ref.current;
+    if (!v || !autoPlay) {
+      setBlocked(true);
+      return;
+    }
+    v.play().catch(() => setBlocked(true));
+  }, [autoPlay]);
+  const play = () => {
+    ref.current?.play().then(() => setBlocked(false)).catch(() => {});
+  };
+  return (
+    <>
+      <video
+        ref={ref}
+        className="hero-video h-full w-full object-cover"
+        src="/media/bid-trabajo.mp4"
+        poster="/media/bid-trabajo-poster.webp"
+        muted
+        loop
+        playsInline
+        preload="metadata"
+        aria-label="Técnicos de BID instalando piso laminado y sellando zoclos"
+        onPlaying={() => setBlocked(false)}
+      />
+      {blocked && (
+        <button
+          type="button"
+          onClick={play}
+          className="absolute left-1/2 top-1/2 z-10 flex -translate-x-1/2 -translate-y-1/2 items-center gap-2 rounded-full bg-white/90 px-5 py-3 font-semibold text-ink shadow-lg backdrop-blur transition-transform hover:scale-105"
+        >
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor" /></svg>
+          Ver video
+        </button>
+      )}
+    </>
   );
 }
